@@ -111,5 +111,4 @@ This project is created for educational and competition purposes
 
 ## THANK YOU!
 
-**THANK YOU!**
 
