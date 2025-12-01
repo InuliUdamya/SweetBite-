@@ -69,7 +69,7 @@ Designed with modern UI principles, animations, and mobile responsiveness.
 - PHP
 
 ### Database:
--MySQL
+- MySQL
 
 ## Database Requirements
 The contact page will only work properly if connected to a database.
