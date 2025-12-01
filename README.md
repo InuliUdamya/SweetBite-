@@ -1,4 +1,3 @@
-
 # SweetBite – E-Commerce Cupcake Website
 
 SweetBite is a fully responsive e-commerce bakery website designed to showcase cupcake products, allow users to add items to a cart, and contact the bakery through a backend-connected form.
@@ -10,7 +9,7 @@ SweetBite is a multi-page *e-commerce website* built to provide an interactive s
 It allows customers to browse products, manage a cart, update quantities, and send messages through a functional backend form.
 Designed with modern UI principles, animations, and mobile responsiveness.
 
-## Key Features
+##Key Features
 
 **E-Commerce Functionality**
  - Add items to cart
@@ -69,7 +68,7 @@ Designed with modern UI principles, animations, and mobile responsiveness.
 - PHP
 
 ### Database:
-- MySQL
+-MySQL
 
 ## Database Requirements
 The contact page will only work properly if connected to a database.
@@ -109,6 +108,4 @@ SweetBite/
 
 This project is created for educational and competition purposes
 
-## THANK YOU!
-
-
+**THANK YOU!**
